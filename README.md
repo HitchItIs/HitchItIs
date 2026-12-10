@@ -18,7 +18,7 @@ A Python tool that checks passwords against the Have I Been Pwned Pwned Password
 
 ### [File Encryptor](https://github.com/HitchItIs/File_Encryptor_MVP)
 
-A Python program for encrypting and decrypting local files with Fernet from the cryptography package. I wrote about 99% of this project myself. It creates a key when needed, turns the original file into an encrypted file that looks like random data, and removes the original after encryption. The encrypted file can only be turned back into the original using the matching key. I liked this project because it worked in practice and gave me a clear result from the code I wrote.
+A Python program for encrypting and decrypting local files with Fernet from the cryptography package. It creates a key when needed, turns the original file into an encrypted file that looks like random data, and removes the original after encryption. The encrypted file can only be turned back into the original using the matching key. I liked this project because it worked in practice and gave me a clear result from the code I wrote.
 
 The key is stored locally in a file called `secret.key`. Keep it safe. If it is lost, the encrypted file cannot be recovered. The program uses normal file deletion, not secure erasure, so keep backups.
 
