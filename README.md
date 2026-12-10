@@ -8,19 +8,19 @@ Python programs, command line tools, APIs, automation, and the basics of IT secu
 
 ## Projects
 
-### [File Encryptor](https://github.com/HitchItIs/File_Encryptor_MVP)
+### [AP1 Trainer](https://github.com/HitchItIs/shiny-palm-tree)
 
-A Python program for encrypting and decrypting local files with Fernet from the cryptography package. I wrote about 99% of the code myself. It creates a key when needed and uses it for later encryption and decryption. I liked this project because it worked in practice and gave me a clear result from the code I wrote.
-
-The key is stored locally in a file called `secret.key`. The program also deletes the input file after a successful operation. This is ordinary file deletion, not secure erasure, so treat this as a learning project and keep backups.
+A desktop app I built to practise for the first part of the FIAE final exam. It covers subnetting, data transfer, RAID, number systems, pricing calculations, and service level agreements. It creates questions, checks answers, runs short exam simulations, and saves progress locally. The project includes a separate test suite.
 
 ### [Password Leak Checker](https://github.com/HitchItIs/pwned_password-check)
 
 A Python tool that checks passwords against the Have I Been Pwned Pwned Passwords service. It calculates the SHA1 hash locally, sends only the first five characters to the range API, then checks the remaining part on the local machine. It also has a batch mode with asynchronous processing and request limits.
 
-### [AP1 Trainer](https://github.com/HitchItIs/shiny-palm-tree)
+### [File Encryptor](https://github.com/HitchItIs/File_Encryptor_MVP)
 
-A desktop app I built to practise for the first part of the FIAE final exam. It covers subnetting, data transfer, RAID, number systems, pricing calculations, and service level agreements. It creates questions, checks answers, runs short exam simulations, and saves progress locally. The project includes a separate test suite.
+A Python program for encrypting and decrypting local files with Fernet from the cryptography package. I wrote about 99% of this project myself. It creates a key when needed, turns the original file into an encrypted file that looks like random data, and removes the original after encryption. The encrypted file can only be turned back into the original using the matching key. I liked this project because it worked in practice and gave me a clear result from the code I wrote.
+
+The key is stored locally in a file called `secret.key`. Keep it safe. If it is lost, the encrypted file cannot be recovered. The program uses normal file deletion, not secure erasure, so keep backups.
 
 ## Tools and technologies
 
