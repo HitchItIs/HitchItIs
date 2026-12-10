@@ -1,34 +1,31 @@
-# Can-Luca Oelker
+# Can Luca Oelker
 
-**Fachinformatiker für Anwendungsentwicklung (FIAE) – Umschulung | Python | IT-Security**
+I am currently retraining as an application developer in Germany. Outside my coursework, I like building small programs that solve practical problems. I am especially interested in Python and IT security. Most of what you see here comes from learning by building, testing, and fixing things myself.
 
-Ich absolviere eine Umschulung zum Fachinformatiker für Anwendungsentwicklung und vertiefe meine Kenntnisse durch eigene, praxisorientierte Softwareprojekte. Besonders interessieren mich Python-Entwicklung, IT-Sicherheit und datenschutzbewusste technische Lösungen.
+## What I enjoy working on
 
-## Schwerpunkte
+Python programs, command line tools, APIs, automation, and the basics of IT security. I also enjoy making software that is useful to other people, not just code that looks good in a repository.
 
-- **Python:** CLI-Anwendungen, modulare Programmierung, asynchrone Verarbeitung und API-Anbindungen
-- **IT-Security:** Prüfung kompromittierter Passwörter nach dem K-Anonymitätsprinzip und DNS-basierte Subdomain-Ermittlung
-- **Softwareentwicklung:** Fehlerbehandlung, Unit-Tests, Git und technische Dokumentation
+## Projects
 
-## Ausgewählte Projekte
+### [File Encryptor](https://github.com/HitchItIs/File_Encryptor_MVP)
+
+A Python program for encrypting and decrypting local files with Fernet from the cryptography package. I wrote about 99% of the code myself. It creates a key when needed and uses it for later encryption and decryption. I liked this project because it worked in practice and gave me a clear result from the code I wrote.
+
+The key is stored locally in a file called `secret.key`. The program also deletes the input file after a successful operation. This is ordinary file deletion, not secure erasure, so treat this as a learning project and keep backups.
 
 ### [Password Leak Checker](https://github.com/HitchItIs/pwned_password-check)
-Ein Python-CLI-Tool zur Abfrage des Have I Been Pwned Pwned Passwords-Dienstes. Der SHA-1-Hash wird lokal gebildet; an die Range-API wird nur das fünfstellige Hash-Präfix gesendet. Der Abgleich des Suffixes erfolgt lokal. Für Dateieingaben gibt es eine begrenzte asynchrone Verarbeitung mit Request-Drosselung.
 
-### [SUB-RECON – Subdomain Scanner](https://github.com/HitchItIs/SubDomain_checker.py)
-Ein Python-Tool, das mögliche Subdomains anhand einer Wordlist über DNS-Abfragen prüft. Eine einfache Wildcard-DNS-Prüfung warnt vor möglichen unzuverlässigen Ergebnissen. Gedacht für eigene Systeme und ausdrücklich autorisierte Tests.
+A Python tool that checks passwords against the Have I Been Pwned Pwned Passwords service. It calculates the SHA1 hash locally, sends only the first five characters to the range API, then checks the remaining part on the local machine. It also has a batch mode with asynchronous processing and request limits.
 
-### [AP1 Trainer für FIAE](https://github.com/HitchItIs/shiny-palm-tree)
-Eine Desktop- und Terminal-Anwendung zur Vorbereitung auf die IHK-Abschlussprüfung Teil 1. Sie enthält sechs Themenmodule, interaktive Aufgaben, Auswertungen, Prüfungssimulationen und eine lokale Fortschrittsspeicherung. Das Projekt besitzt eine modulare Struktur und eine Test-Suite.
+### [AP1 Trainer](https://github.com/HitchItIs/shiny-palm-tree)
 
-## Technologien
+A desktop app I built to practise for the first part of the FIAE final exam. It covers subnetting, data transfer, RAID, number systems, pricing calculations, and service level agreements. It creates questions, checks answers, runs short exam simulations, and saves progress locally. The project includes a separate test suite.
 
-**Python · Git · Linux · Windows · Bash · asyncio · requests · aiofiles · unittest**
+## Tools and technologies
 
-## Kontakt
+Python, Git, Windows, Linux, Bash, asyncio, requests, aiofiles, unittest
 
-[LinkedIn – Can-Luca Oelker](https://www.linkedin.com/in/can-luca-oelker-047a143b1/)
+## Find me elsewhere
 
----
-
-*Die veröffentlichten Projekte sind Lern- und Praxisprojekte. Sicherheitsbezogene Tools sind nicht als Ersatz für professionelle Sicherheitsprüfungen gedacht und dürfen nur auf eigenen oder ausdrücklich freigegebenen Systemen eingesetzt werden.*
+[LinkedIn](https://www.linkedin.com/in/can-luca-oelker-047a143b1/)
